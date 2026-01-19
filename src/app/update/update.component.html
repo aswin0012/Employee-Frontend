@@ -1,0 +1,26 @@
+<div class="container">
+    <form #UpdateForm="ngForm" (ngSubmit)="submit(UpdateForm.value)">
+        <div class="m-3">
+            <input type="number" name="id" class="form-control" placeholder="Id" ngModel>
+        </div>
+        <div class="m-3">
+            <input type="text" name="name" placeholder="Name" class="form-control" ngModel>
+        </div>
+        <div class="m-3">
+            <input type="email" name="email" placeholder="Email" class="form-control" ngModel>
+        </div>
+        <div class="m-3">
+            <input type="text" name="department" placeholder="department" class="form-control" ngModel>
+
+        </div>
+        <div class="m-3">
+            <input type="number" name="salary" placeholder="salary" class="form-control ngModel" ngModel>
+        </div>
+
+        <div class="m-3">
+            <input type="text" name="status" placeholder="Status" class="form-control" ngModel>
+        </div>
+
+        <button type="submit" class="btn btn-primary m-5" > Update</button>
+    </form>
+</div>

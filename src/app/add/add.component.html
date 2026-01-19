@@ -1,0 +1,27 @@
+<div class="container m-5">
+    <form  #EmployeeForm="ngForm"(ngSubmit)="submit(EmployeeForm.value)">
+    <div class="m-3">
+        <input type="text" class="form-control" placeholder="Name" ngModel  #name="ngModel" required />
+        <div style="color:red" *ngIf="name.invalid && name.touched">
+    Name is required
+  </div>
+    </div>
+    <div class="m-3">
+        <input type="email" class="form-control" placeholder="Email" name="email" ngModel>
+
+    </div>
+    <div class="m-3">
+        <input type="text" class="form-control" placeholder="Department"name="department" ngModel>
+
+    </div>
+    <div class="m-3">
+        <input type="number" class="form-control" placeholder="Salary"name="salary" ngModel>
+    </div>
+    <div class="m-3">
+        <input type="text" class="form-control" placeholder="Status"  name="status" ngModel>
+    </div>
+
+    <button type="submit" class= "btn btn-success m-3 text-align-center">Add</button>
+   </form> 
+
+</div>
